@@ -1,0 +1,59 @@
+{
+  "input_dir": "inputs",
+  "output_dir": "outputs",
+  "csv_files": [
+    "custodiante.csv",
+    "operacoes.csv",
+    "rentabilizacao.csv"
+  ],
+  "xlsx_dicionario": "",
+  "csv_delimiter": ",",
+  "csv_encoding": "utf-8",
+  "sample_rows": 30,
+  "output_csv_name": "dicionario_dados.csv",
+  "output_json_name": "dicionario_dados.json",
+  "output_csv_delimiter": ";",
+  "modo_descricao": "dicionario+llm",
+  "dicionario": {
+    "enabled": true
+  },
+  "llm": {
+    "enabled": false,
+    "provider": "ollama",
+    "base_url": "http://localhost:11434",
+    "model": "qwen2.5:3b",
+    "timeout": 60
+  },
+  "normalizacao": {
+    "preservar_acentos_no_nome_amigavel": true
+  },
+  "semantica": {
+    "estrategia_sinonimias": "combinada",
+    "sentence_transformers": {
+      "enabled": true,
+      "model_name": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+      "similarity_threshold": 0.82,
+      "max_sugestoes": 3
+    },
+    "wordnet": {
+      "enabled": true,
+      "language": "por",
+      "max_sugestoes": 3
+    }
+  },
+  "classificacao_relacoes": {
+    "enabled": true,
+    "motor": "lexico_vetorial",
+    "lexico_vetorial": {
+      "model_name": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+      "relacionado_threshold": 0.78,
+      "redundancia_threshold": 0.96,
+      "token_jaccard_relacionado_min": 0.3,
+      "token_jaccard_redundancia_min": 0.85,
+      "token_contencao_redundancia_min": 1.0,
+      "max_relacoes_por_campo": 6,
+      "usar_tipo": true,
+      "stopwords": ["de", "da", "do", "das", "dos", "e", "em", "para", "por", "com"]
+    }
+  }
+}

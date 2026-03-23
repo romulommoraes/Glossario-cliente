@@ -1,0 +1,6 @@
+CodigoCustodiante,NomeCustodiante,ValorTotalOperacoes,TaxaAdministracao,GrauRisco
+CUST-01,Banco Alpha SA,100000.00,0.0050,Baixo
+CUST-02,Custodia Beta Ltda,200000.00,0.0045,Medio
+CUST-03,Gama Investimentos,150000.00,0.0060,Alto
+CUST-04,Delta Trust & Co,500000.00,0.0035,Baixo
+CUST-05,Epsilon Securitizadora,250000.00,0.0055,Medio

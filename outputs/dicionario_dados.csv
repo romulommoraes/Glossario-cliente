@@ -1,0 +1,25 @@
+﻿Tabela;Campo;Nome Amigável;Tipo;Sinonímias Sentence Transformers;Sinonímias WordNet;Campos Relacionados;Redundância Potencial;Descrição do Campo
+custodiante;CodigoCustodiante;Código Custodiante;texto;Código Cliente;Código, Codificacao, Codificação;;;
+custodiante;GrauRisco;Grau Risco;texto;;Grau, Dioptria, Fase;;;
+custodiante;NomeCustodiante;Nome Custodiante;texto;;Nome, Substantivo, Prenomes;;;
+custodiante;TaxaAdministracao;Taxa Administracao;decimal;Taxa Juros;Colectas, Imposto, Impostos;Taxa Juros;;
+custodiante;ValorTotalOperacoes;Valor de Total Operacoes;decimal;;Importância, Valor, Lucro;;;
+operacoes;CodigoCliente;Código Cliente;texto;Código Custodiante, Código Custodiante;Código, Codificacao, Codificação;;;
+operacoes;CodigoCustodiante;Código Custodiante;texto;Código Cliente;Código, Codificacao, Codificação;;;
+operacoes;CodigoOperacao;Código Operação;texto;;Código, Codificacao, Codificação;;;
+operacoes;DataFim;Data de Fim;data;;Data, Dia, Fim;;;
+operacoes;DataInicio;Data de Início;data;;Data, Dia, Começo;;;
+operacoes;DataLiquidacao;Data de Liquidação;data;;Data, Dia, Liquidação;;;
+operacoes;NomeCliente;Nome Cliente;texto;;Nome, Substantivo, Prenomes;;;
+operacoes;NumeroOperacao;Número Operação;inteiro;;Magnitude, Medida, Número;;;
+operacoes;Spread;Spread;decimal;;;;;
+operacoes;TaxaJuros;Taxa Juros;decimal;Taxa Administracao;Colectas, Imposto, Impostos;Taxa Administracao;;
+operacoes;ValorPrincipal;Valor de Principal;decimal;Principal, Valor de Juros Dia;Importância, Valor, Lucro;;;
+rentabilizacao;CodigoOperacao;Código Operação;texto;;Código, Codificacao, Codificação;;;
+rentabilizacao;DataReferencia;Data de Referência;data;;Data, Dia, Referência;;;
+rentabilizacao;JurosAcumuladoTotal;Juros Acumulado Total;decimal;Saldo Devedor Atualizado, Juros Pos Fixado, Juros Pre Fixado;Interesses, Juro, Juros;;;
+rentabilizacao;JurosPosFixado;Juros Pos Fixado;decimal;Juros Acumulado Total, Juros Pre Fixado, Saldo Devedor Atualizado;Interesses, Juro, Juros;Juros Pre Fixado;;
+rentabilizacao;JurosPreFixado;Juros Pre Fixado;decimal;Juros Pos Fixado, Juros Acumulado Total;Interesses, Juro, Juros;Juros Pos Fixado;;
+rentabilizacao;Principal;Principal;decimal;Valor de Principal;Fundamental, Preliminar, Primeira;;;
+rentabilizacao;SaldoDevedorAtualizado;Saldo Devedor Atualizado;decimal;Juros Acumulado Total, Juros Pos Fixado;Devedor, Devedora;;;
+rentabilizacao;ValorJurosDia;Valor de Juros Dia;decimal;Valor de Principal;Importância, Valor, Lucro;;;

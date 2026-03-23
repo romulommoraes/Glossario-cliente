@@ -1,0 +1,33 @@
+{
+  "input_dir": "inputs",
+  "output_dir": "outputs",
+
+  "csv_files": [
+    "custodiante.csv",
+    "operacoes.csv",
+    "rentabilizacao.csv"
+  ],
+
+  "xlsx_dicionario": "dicionario_dados.xlsx",
+
+  "csv_delimiter": ",",
+  "csv_encoding": "utf-8",
+
+  "modo_descricao": "dicionario+llm",
+
+  "dicionario": {
+    "enabled": true
+  },
+
+  "llm": {
+    "enabled": false,
+    "provider": "ollama",
+    "base_url": "http://localhost:11434",
+    "model": "qwen2.5:3b",
+    "timeout": 60
+  },
+
+  "normalizacao": {
+    "preservar_acentos_no_nome_amigavel": true
+  }
+}
